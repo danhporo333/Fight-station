@@ -16,7 +16,7 @@ const BUTTON_CLASS =
 const HERO_GAME_COUNT_LABEL = '400'
 
 /** Số game trong dải trượt ở trang chủ; xem hết ở /games */
-const HOME_GAME_LIMIT = 16
+const HOME_GAME_LIMIT = 100
 
 /** Trang chủ: ghép các feature. Sau này thêm PromotionList... */
 export function HomePage() {
@@ -29,9 +29,9 @@ export function HomePage() {
     { value: HERO_GAME_COUNT_LABEL, label: 'Tựa game' },
     ...(branchSummary
       ? [
-          { value: String(branchSummary.ps5Total), label: 'Máy PS5' },
-          { value: String(branchSummary.count), label: 'Chi nhánh' },
-        ]
+        { value: String(branchSummary.ps5Total), label: 'Máy PS5' },
+        { value: String(branchSummary.count), label: 'Chi nhánh' },
+      ]
       : []),
   ]
 
